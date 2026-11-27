@@ -61,7 +61,47 @@
     },
     {
       "@type": "LocationFeatureSpecification",
+      "name": "冷蔵庫",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "電子レンジ",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "電気ケトル",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "炊飯器",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "トースター",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "洗濯機",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Wi-Fi",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
       "name": "共用浴室",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "共用トイレ",
       "value": true
     }
   ]
@@ -305,6 +345,66 @@ header {
 
 .concept-sharing p {
   margin-bottom:22px;
+}
+
+/* 宿泊情報 */
+
+.stay-info {
+  max-width:900px;
+  margin:32px auto 0;
+  padding:26px;
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:12px;
+}
+
+.stay-info h3 {
+  margin-bottom:18px;
+  color:var(--brown);
+  font-size:1.15rem;
+}
+
+.capacity-box {
+  margin-bottom:24px;
+}
+
+.capacity-box strong {
+  color:var(--brown);
+}
+
+.facility-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:12px;
+}
+
+.facility-card {
+  background:#fffdf8;
+  border:1px solid var(--line);
+  border-radius:10px;
+  padding:15px 17px;
+}
+
+.facility-card strong {
+  display:block;
+  color:var(--brown);
+  margin-bottom:3px;
+}
+
+.facility-card span {
+  display:block;
+  font-size:.88rem;
+}
+
+.facility-detail {
+  margin:5px 0 0;
+  padding-left:1.2em;
+  font-size:.88rem;
+  line-height:1.8;
+}
+
+.facility-detail li {
+  margin:0;
 }
 
 /* 間取り図：白い枠なし・画面全幅 */
@@ -615,9 +715,35 @@ details p {
   background:#f8f0e5;
 }
 
-.winter-notice {
+.access-info {
   max-width:760px;
   margin:34px auto 0;
+  padding:24px 28px;
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:#fffaf2;
+  text-align:left;
+}
+
+.access-info h3 {
+  color:var(--brown);
+  margin-bottom:10px;
+  font-size:1.08rem;
+}
+
+.access-info p {
+  margin:0;
+}
+
+.parking-note {
+  margin-top:18px!important;
+  font-size:.9rem;
+  color:#745d4a;
+}
+
+.winter-notice {
+  max-width:760px;
+  margin:24px auto 0;
   padding:24px 28px;
   border:2px solid #b88b68;
   border-radius:12px;
@@ -826,6 +952,29 @@ footer {
     padding-bottom:0;
   }
 
+  .stay-info {
+    padding:18px;
+    margin-top:25px;
+  }
+
+  .stay-info p {
+    font-size:14px;
+  }
+
+  .facility-grid {
+    grid-template-columns:1fr;
+    gap:10px;
+  }
+
+  .facility-card {
+    padding:13px 15px;
+  }
+
+  .facility-card span,
+  .facility-detail {
+    font-size:13px;
+  }
+
   .floor-heading {
     padding:0 18px;
   }
@@ -881,6 +1030,7 @@ footer {
     padding:11px 8px;
   }
 
+  .access-info,
   .winter-notice {
     padding:18px;
   }
@@ -1048,6 +1198,67 @@ footer {
       こたつのある和室やキッチン、浴室、トイレなどは共用です。
       譲り合いながら、気取らずお過ごしください。
     </p>
+
+    <!-- 宿泊人数・設備 -->
+
+    <div class="stay-info">
+
+      <h3>宿泊人数・寝具</h3>
+
+      <div class="capacity-box">
+        <p>
+          <strong>ベッド利用：最大4名</strong><br>
+          二段ベッド2台（各2名）をご用意しています。
+        </p>
+
+        <p>
+          5名以上での宿泊をご希望の場合は、
+          床でお休みいただく形となります。<br>
+          寝具をご持参いただければ、
+          4名を超えての宿泊も可能です。
+        </p>
+
+        <p class="note">
+          ※宿泊人数については事前にご相談ください。<br>
+          ※布団・その他の寝具を4組ご用意しています。
+        </p>
+      </div>
+
+      <h3>設備・共用スペース</h3>
+
+      <div class="facility-grid">
+
+        <div class="facility-card">
+          <strong>🍳 共用キッチン</strong>
+          <span>ご自由にご利用いただけます。</span>
+
+          <ul class="facility-detail">
+            <li>冷蔵庫</li>
+            <li>電子レンジ</li>
+            <li>電気ケトル</li>
+            <li>炊飯器</li>
+            <li>トースター</li>
+          </ul>
+        </div>
+
+        <div class="facility-card">
+          <strong>🧺 洗濯機</strong>
+          <span>ご利用いただけます。</span>
+        </div>
+
+        <div class="facility-card">
+          <strong>📶 Wi-Fi</strong>
+          <span>ご利用いただけます。</span>
+        </div>
+
+        <div class="facility-card">
+          <strong>🛁 浴室・トイレ</strong>
+          <span>共用です。</span>
+        </div>
+
+      </div>
+
+    </div>
   </div>
 
   <!-- フロアマップ：幅制限の外に配置 -->
@@ -1129,6 +1340,7 @@ footer {
       </p>
 
       <div class="room-gallery-scroll">
+
         <figure class="room-gallery-item">
           <img
             src="outside.png"
@@ -1191,6 +1403,7 @@ footer {
           >
           <figcaption>ダイニングテーブル</figcaption>
         </figure>
+
       </div>
     </div>
   </div>
@@ -1200,6 +1413,7 @@ footer {
 
 <section class="section-alt" id="price">
   <div class="wrap">
+
     <div class="center">
       <div class="eyebrow">STAY &amp; PRICE</div>
       <h2>宿泊料金</h2>
@@ -1207,8 +1421,11 @@ footer {
     </div>
 
     <div class="rates">
+
       <div class="price-table-wrap">
+
         <table class="price-table">
+
           <thead>
             <tr>
               <th>区分</th>
@@ -1218,34 +1435,42 @@ footer {
           </thead>
 
           <tbody>
+
             <tr>
               <td>大人<br>（高校生以上）</td>
               <td>3,000円</td>
               <td>3,500円</td>
             </tr>
+
             <tr>
               <td>小・中学生</td>
               <td>2,000円</td>
               <td>2,500円</td>
             </tr>
+
             <tr>
               <td>未就学児<br>（寝具あり）</td>
               <td>1,000円</td>
               <td>1,000円</td>
             </tr>
+
             <tr>
               <td>未就学児<br>（添い寝）</td>
               <td>無料</td>
               <td>無料</td>
             </tr>
+
           </tbody>
+
         </table>
+
       </div>
+
     </div>
 
     <p class="center note" style="margin-top:22px">
       ※休前日は土曜日・祝日の前日です。<br>
-      ※年末年始料金は12月28日〜1月3日に適用します。<br>
+      ※年末年始（12月28日〜1月3日）は要相談です。<br>
       ※冬季は、小学生以上1名につき1泊300円の暖房費を別途いただきます。
     </p>
 
@@ -1256,18 +1481,21 @@ footer {
       お支払いは現地で現金にてお願いいたします。<br>
       宿泊可能日は事前のお問い合わせにてご案内します。
     </p>
+
   </div>
 </section>
 
 <!-- よくあるご質問 -->
 
 <section class="wrap" id="faq">
+
   <div class="center">
     <div class="eyebrow">FAQ</div>
     <h2>よくあるご質問</h2>
   </div>
 
   <div class="faq">
+
     <details>
       <summary>毎日営業していますか？</summary>
       <p>
@@ -1285,6 +1513,19 @@ footer {
         それ以外は基本的に共用です。<br>
         宿主やほかの宿泊者と同じ空間で過ごす、
         シェアハウスに近い宿泊スタイルです。
+      </p>
+    </details>
+
+    <details>
+      <summary>何名まで泊まれますか？</summary>
+      <p>
+        二段ベッド2台があり、
+        ベッドを利用する場合は最大4名です。<br>
+        5名以上の場合は床でお休みいただく形となります。<br>
+        寝具をご持参いただければ、
+        4名を超えての宿泊も可能です。<br>
+        お子様連れでの宿泊も可能ですので、
+        人数については事前にご相談ください。
       </p>
     </details>
 
@@ -1308,7 +1549,8 @@ footer {
       <summary>休前日・年末年始の料金はいつ適用されますか？</summary>
       <p>
         土曜日と祝日の前日は休前日料金です。<br>
-        12月28日〜1月3日は年末年始料金を適用します。<br>
+        12月28日〜1月3日は年末年始期間となり、
+        料金は要相談です。<br>
         冬季暖房費は小学生以上1名につき
         1泊300円を別途いただきます。
       </p>
@@ -1345,7 +1587,45 @@ footer {
       <summary>キッチンは使えますか？</summary>
       <p>
         はい。共用キッチンをご利用いただけます。<br>
+        冷蔵庫、電子レンジ、電気ケトル、
+        炊飯器、トースターもご利用いただけます。<br>
         宿主やほかのお客様と譲り合ってご利用ください。
+      </p>
+    </details>
+
+    <details>
+      <summary>洗濯機は使えますか？</summary>
+      <p>
+        はい。洗濯機をご利用いただけます。
+      </p>
+    </details>
+
+    <details>
+      <summary>Wi-Fiはありますか？</summary>
+      <p>
+        はい。Wi-Fiをご利用いただけます。
+      </p>
+    </details>
+
+    <details>
+      <summary>駐車場はありますか？</summary>
+      <p>
+        敷地内に3台分の駐車スペースがあります。
+        予約は必要ありません。<br>
+        大型車・ワンボックス車もご利用いただけます。<br>
+        ただし、積雪が多い場合や除雪が間に合わない場合は、
+        敷地内駐車場をご利用いただけず、
+        徒歩数分の別の駐車場所をご案内することがあります。
+      </p>
+    </details>
+
+    <details>
+      <summary>車で行く場合、最寄りのICはどこですか？</summary>
+      <p>
+        最寄りICは高鷲ICです。<br>
+        高鷲ICから車で約10分です。<br>
+        冬季は積雪や路面凍結があるため、
+        スタッドレスタイヤを装着してお越しください。
       </p>
     </details>
 
@@ -1361,13 +1641,16 @@ footer {
         ご相談ください。
       </p>
     </details>
+
   </div>
 </section>
 
 <!-- お問い合わせ -->
 
 <section class="cta" id="contact">
+
   <div class="eyebrow">CONTACT</div>
+
   <h2>空き状況を問い合わせる</h2>
 
   <p>
@@ -1388,16 +1671,22 @@ footer {
   <p class="note">
     ※お問い合わせの時点では予約は確定しておりません。
   </p>
+
 </section>
 
 <!-- アクセス -->
 
 <section class="access" id="access">
+
   <div class="wrap center">
+
     <div class="eyebrow">ACCESS</div>
+
     <h2>アクセス</h2>
 
-    <p>岐阜県郡上市高鷲町鮎立1047</p>
+    <p>
+      岐阜県郡上市高鷲町鮎立1047
+    </p>
 
     <a
       href="https://www.google.com/maps/search/?api=1&amp;query=岐阜県郡上市高鷲町鮎立1047"
@@ -1407,31 +1696,71 @@ footer {
       Googleマップで場所を見る ↗
     </a>
 
+    <div class="access-info">
+
+      <h3>🚗 お車でお越しの場合</h3>
+
+      <p>
+        <strong>最寄りIC：高鷲IC</strong><br>
+        高鷲ICから車で約10分です。
+      </p>
+
+      <h3 style="margin-top:22px">
+        🅿️ 駐車場
+      </h3>
+
+      <p>
+        敷地内に3台分の駐車スペースがあります。<br>
+        予約不要・大型車／ワンボックス車もご利用いただけます。
+      </p>
+
+      <p class="parking-note">
+        積雪が多い場合や除雪が間に合わない場合は、
+        敷地内駐車場をご利用いただけず、
+        徒歩数分の別の駐車場所をご案内することがあります。
+      </p>
+
+    </div>
+
     <div class="winter-notice">
+
       <h3>❄️ 冬季にお越しのお客様へ</h3>
+
       <p>
         冬季は積雪や路面凍結が発生します。<br>
+
         <strong>
           お車でお越しの際は、必ずスタッドレスタイヤを装着してください。
         </strong>
+
         <br><br>
+
+        4WD車を推奨しています。<br>
         天候や道路状況によってはチェーンが必要になる場合もあります。
         時間に余裕を持って、安全運転でお越しください。
       </p>
+
     </div>
+
   </div>
+
 </section>
 
 <!-- 周辺情報 -->
 
 <section class="wrap" id="around">
+
   <div class="center">
+
     <div class="eyebrow">NEARBY INFORMATION</div>
+
     <h2>まつぼっくりの周辺情報</h2>
+
     <p class="around-intro">
       温泉やお買い物、道の駅、四季折々の観光スポット。<br>
       高鷲・郡上での滞在をお楽しみください。
     </p>
+
   </div>
 
   <!-- 温泉 -->
@@ -1439,6 +1768,7 @@ footer {
   <h3 class="around-heading">♨️ 温泉</h3>
 
   <div class="around-grid">
+
     <a class="around-card"
        href="https://www.google.com/maps/search/?api=1&amp;query=湯の平温泉+郡上市"
        target="_blank" rel="noopener">
@@ -1488,14 +1818,17 @@ footer {
       </div>
       <span class="around-arrow">↗</span>
     </a>
+
   </div>
 
   <!-- コンビニ・スーパー -->
 
   <h3 class="around-heading">🛒 コンビニ・スーパー</h3>
+
   <h4 class="around-subheading">コンビニ</h4>
 
   <div class="around-grid">
+
     <a class="around-card"
        href="https://www.google.com/maps/search/?api=1&amp;query=ファミリーマート+高鷲インター店"
        target="_blank" rel="noopener">
@@ -1525,11 +1858,13 @@ footer {
       </div>
       <span class="around-arrow">↗</span>
     </a>
+
   </div>
 
   <h4 class="around-subheading">スーパー</h4>
 
   <div class="around-grid">
+
     <a class="around-card"
        href="https://www.google.com/maps/search/?api=1&amp;query=バロー白鳥店"
        target="_blank" rel="noopener">
@@ -1549,6 +1884,7 @@ footer {
       </div>
       <span class="around-arrow">↗</span>
     </a>
+
   </div>
 
   <!-- 道の駅 -->
@@ -1556,6 +1892,7 @@ footer {
   <h3 class="around-heading">🚗 道の駅</h3>
 
   <div class="around-grid">
+
     <a class="around-card"
        href="https://www.google.com/maps/search/?api=1&amp;query=道の駅+清流の里しろとり"
        target="_blank" rel="noopener">
@@ -1595,14 +1932,17 @@ footer {
       </div>
       <span class="around-arrow">↗</span>
     </a>
+
   </div>
 
   <!-- 周辺スポット -->
 
   <h3 class="around-heading">🌿 周辺スポット</h3>
+
   <h4 class="around-subheading">❄️ スキー・スノーボード</h4>
 
   <div class="around-grid">
+
     <a class="around-card"
        href="https://www.google.com/maps/search/?api=1&amp;query=鷲ヶ岳スキー場"
        target="_blank" rel="noopener">
@@ -1662,11 +2002,13 @@ footer {
       </div>
       <span class="around-arrow">↗</span>
     </a>
+
   </div>
 
   <h4 class="around-subheading">🌼 観光・お出かけ</h4>
 
   <div class="around-grid">
+
     <a class="around-card"
        href="https://www.google.com/maps/search/?api=1&amp;query=牧歌の里"
        target="_blank" rel="noopener">
@@ -1706,11 +2048,13 @@ footer {
       </div>
       <span class="around-arrow">↗</span>
     </a>
+
   </div>
 
   <h4 class="around-subheading">🌲 登山・川遊び・アウトドア</h4>
 
   <div class="around-grid">
+
     <a class="around-card"
        href="https://www.google.com/maps/search/?api=1&amp;query=大日ヶ岳+ひるがの登山口"
        target="_blank" rel="noopener">
@@ -1760,6 +2104,7 @@ footer {
       </div>
       <span class="around-arrow">↗</span>
     </a>
+
   </div>
 
   <p class="note center" style="margin-top:30px">
@@ -1769,6 +2114,7 @@ footer {
     ※施設の営業時間・営業期間・利用状況は季節により異なります。
     お出かけ前に各施設の最新情報をご確認ください。
   </p>
+
 </section>
 
 </main>
@@ -1825,12 +2171,14 @@ const galleries = {
       title:"冬の外観"
     }
   ],
+
   entrance: [
     {
       src:"entrance.jpeg",
       title:"玄関・土間"
     }
   ],
+
   living: [
     {
       src:"washitsu-winter.png",
@@ -1841,18 +2189,21 @@ const galleries = {
       title:"こたつを囲む時間（イメージ）"
     }
   ],
+
   bed4: [
     {
       src:"washitsu-4.jpeg",
       title:"和室4畳・二段ベッド"
     }
   ],
+
   bed8: [
     {
       src:"washitsu-8.jpeg",
       title:"和室8畳・二段ベッド"
     }
   ],
+
   kitchen: [
     {
       src:"kitchen.jpeg",
@@ -1993,6 +2344,7 @@ document.addEventListener("keydown", event => {
     ) {
       event.preventDefault();
       last.focus();
+
     } else if (
       !event.shiftKey &&
       document.activeElement === last
